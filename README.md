@@ -5,4 +5,4 @@
 
 i'm a `egypt`-based tech nerd & i work on web apps using modern typescript ecosystem.
 
-feel free to check out [my personal site](https://abdlrhmn0x7e.vercel.app/)!!
+feel free to check out [my personal site](https://www.abdlrhmn.dev/)!!
